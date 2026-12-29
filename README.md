@@ -107,13 +107,13 @@ go test -v ./...
 
 ## Used in Production
 
-This package powers the [Sentiment Analysis](https://requiems.xyz/en/apis/sentiment)
-endpoint on [Requiems API](https://requiems.xyz), an all-in-one backend API
+This package powers the [Sentiment Analysis](https://requiemsapi.com/en/apis/sentiment)
+endpoint on [Requiems API](https://requiemsapi.com), an all-in-one backend API
 for SaaS products (auth, fraud detection, payments intelligence, global data,
 data integrity).
 
-- Full API docs: https://requiems.xyz/en/apis
-- Systems overview: https://requiems.xyz/en/systems
+- Full API docs: https://requiemsapi.com/en/apis
+- Systems overview: https://requiemsapi.com/en/systems
 
 Need more than sentiment scoring on the same text? Requiems API's **Data
 Integrity** system adds content moderation (profanity/toxicity detection) and
